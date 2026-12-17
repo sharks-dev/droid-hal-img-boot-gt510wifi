@@ -2,7 +2,7 @@
 set -e
 INITRD=$1
 OUT=$2
-CMDLINE='earlycon console=ttyMSM0,115200'
+CMDLINE='earlycon console=ttyMSM0,115200 console=tty0 msm.allow_vram_carveout=1 msm.vram=128m loglevel=7 ignore_loglevel'
 DTB=msm8916-samsung-gt510.dtb
 
 # Only if your bootloader wants the DTB appended to the kernel (Image.gz on arm64):
